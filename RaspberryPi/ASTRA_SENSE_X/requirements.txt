@@ -1,0 +1,8 @@
+pyserial
+pandas
+numpy
+matplotlib
+streamlit
+plotly
+pydeck
+adafruit-circuitpython-bmp280

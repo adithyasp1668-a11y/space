@@ -1,0 +1,7 @@
+dashboard_env/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.tar.gz

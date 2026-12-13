@@ -1,0 +1,5 @@
+Sensor,Samples,Maximum,Average,Above_450
+Piezo 1,166,1714.0,59.73,5
+Piezo 2,24,2382.0,329.96,7
+Piezo 3,19,3274.0,495.63,9
+Piezo 4,22,529.0,281.23,9
