@@ -1,0 +1,14 @@
+*.jou
+*.log
+*.str
+*.backup
+*.wdb
+*.bit
+*.ltx
+.Xil/
+.cache/
+.gen/
+.hw/
+.runs/
+.sim/
+.ip_user_files/

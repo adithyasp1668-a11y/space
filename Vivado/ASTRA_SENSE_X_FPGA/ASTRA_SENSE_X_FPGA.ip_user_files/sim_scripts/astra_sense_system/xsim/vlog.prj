@@ -1,0 +1,18 @@
+verilog xil_defaultlib -i "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/c730/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ac2f/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/aa83/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/20f0/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ec67/hdl" \
+"../../../bd/astra_sense_system/ip/astra_sense_system_processing_system7_0_0/sim/astra_sense_system_processing_system7_0_0.v" \
+"../../../bd/astra_sense_system/ip/astra_sense_system_axi_smc_0/bd_0/sim/rtl/bd_cf3d.v" \
+
+sv xil_defaultlib -i "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/c730/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ac2f/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/aa83/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/20f0/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ec67/hdl" \
+"../../../bd/astra_sense_system/ip/astra_sense_system_axi_smc_0/bd_0/ip/ip_0/sim/bd_cf3d_sc_ul_0.sv" \
+"../../../bd/astra_sense_system/ip/astra_sense_system_axi_smc_0/sim/astra_sense_system_axi_smc_0.sv" \
+
+verilog xil_defaultlib -i "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/c730/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ac2f/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/aa83/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/20f0/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ec67/hdl" \
+"../../../bd/astra_sense_system/sim/rtl/astra_sense_system.v" \
+
+sv xil_defaultlib -i "../../../../../../../AMDDesignTools/2026.2/Vivado/data/rsb/busdef" --include "C:/AMDDesignTools/2026.2/Vivado/data/xilinx_vip/include" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/c730/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ac2f/hdl" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/aa83/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/20f0/hdl/verilog" --include "../../../../ASTRA_SENSE_X_FPGA.gen/sources_1/bd/astra_sense_system/ipshared/ec67/hdl" \
+"../../../bd/astra_sense_system/ip/astra_sense_system_parallel_sensor_proc_0_0/sim/astra_sense_system_parallel_sensor_proc_0_0.sv" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
